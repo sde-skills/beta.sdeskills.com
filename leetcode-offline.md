@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "LeetCode Offline: Can You Practice Without Internet?"
-description: LeetCode offline, explained. LeetCode needs an internet connection to run and submit code, but you can still practice coding interview problems offline. Here is how, plus free live practice with other engineers.
+title: "LeetCode Offline or Without Login: Can You Practice?"
+description: LeetCode offline and without login, explained. Running and submitting code needs internet and a free account, but you can still practice coding interview problems offline. Here is how, plus free live practice with other engineers.
 background: '/img/bg-index.jpg'
 permalink: /leetcode-offline
 ---
@@ -15,6 +15,13 @@ solutions needs an internet connection. There is no official offline mode.
 
 You can still get a lot of useful practice done without a connection. The skill interviews test is
 problem solving, not the website.
+
+## Can you use LeetCode without logging in?
+
+Partly. You can read problem statements without an account, but LeetCode asks you to log in or sign
+up before you can run or submit code. A free account covers most problems. If you would rather not
+sign up yet, read the problem, solve it on paper or in your own editor, and test it with your own
+examples, the same way you would practice offline.
 
 ## Ways to practice coding problems offline
 
