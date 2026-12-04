@@ -20,20 +20,21 @@
   window.sdeskillsDiscordConversion = function (url) {
     gtag('event', 'conversion', {'send_to': 'AW-674035741/TJfeCLDJ5K0dEJ3ws8EC', 'value': 1.0, 'currency': 'USD'});
     // Same click as a GA4 event (key event in GA4) so we can see which pages drive joins.
-    gtag('event', 'join_click', {'send_to': 'G-2R9R7CDGJ6', 'link_url': url || '', 'page_path': location.pathname, 'visit_src': (function(){try{return sessionStorage.getItem('sdeskills_src')||'other'}catch(e){return ''}})()});
+    gtag('event', 'join_click', {'send_to': 'G-2R9R7CDGJ6', 'link_url': url || '', 'page_path': location.pathname, 'visit_src': sdeskillsSrc() || 'other'});
   };
-  // Remember for the whole visit that it came from a Google ad (gclid etc. are only on the landing URL),
-  // so /discord links can send ad visitors to their own invite (/discord?src=ad, see functions/discord.js).
+  // Remember for 30 days that this visitor came from a Google ad (gclid etc. are only on the landing URL),
+  // in a cookie on .sdeskills.com, so /discord links send them to the ad invite (/discord?src=ad, see functions/discord.js).
   (function () {
     try {
       var q = new URLSearchParams(location.search);
       if (q.get('gclid') || q.get('gbraid') || q.get('wbraid') || q.get('src') === 'ad' || q.get('utm_medium') === 'cpc') {
-        sessionStorage.setItem('sdeskills_src', 'ad');
+        document.cookie = 'src=ad; Max-Age=2592000; Path=/; Domain=.sdeskills.com; SameSite=Lax; Secure';
       }
     } catch (e) {}
   })();
   function sdeskillsSrc() {
-    try { return sessionStorage.getItem('sdeskills_src') || ''; } catch (e) { return ''; }
+    var m = document.cookie.match(/(?:^|;\s*)src=([^;]*)/);
+    return m ? decodeURIComponent(m[1]) : '';
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
