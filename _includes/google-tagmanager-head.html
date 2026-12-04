@@ -20,11 +20,28 @@
   window.sdeskillsDiscordConversion = function (url) {
     gtag('event', 'conversion', {'send_to': 'AW-674035741/TJfeCLDJ5K0dEJ3ws8EC', 'value': 1.0, 'currency': 'USD'});
     // Same click as a GA4 event (key event in GA4) so we can see which pages drive joins.
-    gtag('event', 'join_click', {'send_to': 'G-2R9R7CDGJ6', 'link_url': url || '', 'page_path': location.pathname});
+    gtag('event', 'join_click', {'send_to': 'G-2R9R7CDGJ6', 'link_url': url || '', 'page_path': location.pathname, 'visit_src': (function(){try{return sessionStorage.getItem('sdeskills_src')||'other'}catch(e){return ''}})()});
   };
+  // Remember for the whole visit that it came from a Google ad (gclid etc. are only on the landing URL),
+  // so /discord links can send ad visitors to their own invite (/discord?src=ad, see functions/discord.js).
+  (function () {
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.get('gclid') || q.get('gbraid') || q.get('wbraid') || q.get('src') === 'ad' || q.get('utm_medium') === 'cpc') {
+        sessionStorage.setItem('sdeskills_src', 'ad');
+      }
+    } catch (e) {}
+  })();
+  function sdeskillsSrc() {
+    try { return sessionStorage.getItem('sdeskills_src') || ''; } catch (e) { return ''; }
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (a && /(^|\/\/(www\.)?sdeskills\.com)\/(discord|invite|zoom|meetup|meetup-sea|join-meetup-sea)\/?($|[?#])|discord\.(gg|com\/invite)\/|zoom\.us\/j\/|meetup\.com\/skillets/.test(a.getAttribute('href'))) {
+      // ad visitors: rewrite /discord to /discord?src=ad before the browser follows the link
+      if (sdeskillsSrc() === 'ad' && /(^|\/\/(www\.)?sdeskills\.com)\/discord\/?$/.test(a.getAttribute('href'))) {
+        a.setAttribute('href', a.getAttribute('href').replace(/\/?$/, '') + '?src=ad');
+      }
       window.sdeskillsDiscordConversion(a.href);
     }
   });
