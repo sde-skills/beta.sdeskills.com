@@ -52,6 +52,16 @@ can solve a new problem in it without hints.
 | Dynamic programming | Climbing Stairs (70), House Robber (198), Coin Change (322), Longest Increasing Subsequence (300) |
 
 
+<div class="alert alert-light border mb-4" role="note">
+  <strong>Working through this sheet?</strong> Don't do it alone. Post the problem you solved today in our free
+  Discord, get a hint when you're stuck, and join a free daily practice session where volunteers solve these
+  same problems live.
+  <div class="mt-2">
+    <a class="btn btn-primary btn-sm mr-2 mb-1" href="https://www.sdeskills.com/discord">Get help on Discord, free</a>
+    <a class="btn btn-outline-primary btn-sm mb-1" href="https://www.sdeskills.com/zoom">Join today's practice on Zoom</a>
+  </div>
+</div>
+
 ## Quick DSA notes: when to use each pattern
 
 - **Hashing**: you need fast lookups or counts ("have I seen this before?").

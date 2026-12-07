@@ -22,6 +22,8 @@ background: '/img/bg-resources.jpg'
 * [Graphs for Coding Interviews: BFS vs Dijkstra, Topological Sort]({{ '/guides/graph-algorithms-interview' | relative_url }})
 * [Design a URL Shortener (and Pastebin)]({{ '/guides/url-shortener-system-design' | relative_url }})
 * [Design a Chat App Like WhatsApp]({{ '/guides/chat-app-system-design' | relative_url }})
+* [Design an Airline Reservation System]({{ '/guides/airline-reservation-system-design' | relative_url }})
+* [Design Quora (a Q&A Site)]({{ '/guides/quora-system-design' | relative_url }})
 * [Can You Do LeetCode Offline?]({{ '/leetcode-offline' | relative_url }})
 
 
