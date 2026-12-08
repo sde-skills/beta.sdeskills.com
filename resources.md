@@ -24,6 +24,8 @@ background: '/img/bg-resources.jpg'
 * [Design a Chat App Like WhatsApp]({{ '/guides/chat-app-system-design' | relative_url }})
 * [Design an Airline Reservation System]({{ '/guides/airline-reservation-system-design' | relative_url }})
 * [Design Quora (a Q&A Site)]({{ '/guides/quora-system-design' | relative_url }})
+* [Design a Metrics Monitoring (Telemetry) System]({{ '/guides/telemetry-system-design' | relative_url }})
+* [Design a Stock Exchange]({{ '/guides/stock-exchange-system-design' | relative_url }})
 * [Can You Do LeetCode Offline?]({{ '/leetcode-offline' | relative_url }})
 
 
