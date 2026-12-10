@@ -26,6 +26,7 @@ background: '/img/bg-resources.jpg'
 * [Design Quora (a Q&A Site)]({{ '/guides/quora-system-design' | relative_url }})
 * [Design a Metrics Monitoring (Telemetry) System]({{ '/guides/telemetry-system-design' | relative_url }})
 * [Design a Stock Exchange]({{ '/guides/stock-exchange-system-design' | relative_url }})
+* [Design a Distributed Job Scheduler]({{ '/guides/job-scheduler-system-design' | relative_url }})
 * [Can You Do LeetCode Offline?]({{ '/leetcode-offline' | relative_url }})
 
 

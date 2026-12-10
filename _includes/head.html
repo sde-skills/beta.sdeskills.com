@@ -12,7 +12,8 @@
   <meta name="image" property="og:image" content="/sdeskills.jpg" />
 
   <title>
-    {% if page.title %}{{ page.title | escape }} - {{ site.title | escape }}
+    {% if page.seo_title %}{{ page.seo_title | escape }}
+    {% elsif page.title %}{{ page.title | escape }} - {{ site.title | escape }}
     {% else %}{{ site.title | escape }}{% endif %}
   </title>
   <meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">

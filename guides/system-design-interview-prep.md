@@ -78,7 +78,7 @@ See the [full schedule]({{ '/programs' | relative_url }}).
 |---|---|
 | 1 | Building blocks: caching, databases, load balancing, queues |
 | 2 | The 6-step answer structure on 2 easy prompts ([URL shortener]({{ '/guides/url-shortener-system-design' | relative_url }}), [rate limiter]({{ '/guides/rate-limiter-system-design' | relative_url }})) |
-| 3 | Bigger prompts (news feed, [chat app]({{ '/guides/chat-app-system-design' | relative_url }}), [airline booking]({{ '/guides/airline-reservation-system-design' | relative_url }}), [Quora]({{ '/guides/quora-system-design' | relative_url }}), [stock exchange]({{ '/guides/stock-exchange-system-design' | relative_url }}), [metrics monitoring]({{ '/guides/telemetry-system-design' | relative_url }})) and estimating scale |
+| 3 | Bigger prompts (news feed, [chat app]({{ '/guides/chat-app-system-design' | relative_url }}), [airline booking]({{ '/guides/airline-reservation-system-design' | relative_url }}), [Quora]({{ '/guides/quora-system-design' | relative_url }}), [stock exchange]({{ '/guides/stock-exchange-system-design' | relative_url }}), [metrics monitoring]({{ '/guides/telemetry-system-design' | relative_url }}), [job scheduler]({{ '/guides/job-scheduler-system-design' | relative_url }})) and estimating scale |
 | 4 | Mock interviews with feedback; fix your weakest step |
 
 Keep practicing algorithms alongside design. See our [LeetCode practice guide]({{ '/leetcode' | relative_url }}).
