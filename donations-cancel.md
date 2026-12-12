@@ -1,5 +1,6 @@
 ---
 sitemap: false
+noindex: true
 layout: page
 title: Oops!
 description: Something went wrong with your donation
