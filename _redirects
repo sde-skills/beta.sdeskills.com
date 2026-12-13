@@ -11,6 +11,9 @@
 /github                https://github.com/sde-skills/meetupHandoutsAndCode
 
 
+# Guides index (exact path only; /guides/<name> pages are untouched)
+/guides                /resources   301
+
 # social media
 /fb                    https://fb.com/groups/sdeskills
 /facebook              https://fb.com/groups/sdeskills
