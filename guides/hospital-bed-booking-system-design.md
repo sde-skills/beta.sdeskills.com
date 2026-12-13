@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Design a Hospital Bed Booking System: System Design Interview Guide"
-description: A step-by-step hospital bed booking system design for interviews: availability search, holds with expiry, double booking and consistency, with tested Python.
+description: "A step-by-step hospital bed booking system design for interviews: availability search, holds with expiry, double booking and consistency, with tested Python."
 background: '/img/bg-presenters.jpg'
 permalink: /guides/hospital-bed-booking-system-design
 ---
