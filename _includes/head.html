@@ -26,7 +26,7 @@
 
   <link rel="stylesheet" href="{{"/assets/main.css" | relative_url }}">
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+  {% assign canon = page.url | replace:'/index.html','/' | replace:'.html','' %}{% if canon contains '/index' %}{% assign canon = canon | replace:'/index','/' %}{% endif %}<link rel="canonical" href="{{ canon | absolute_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ "/feed.xml" | relative_url }}">
   {% include google-tagmanager-head.html %}
   {% include facebook-pixel.html %}
