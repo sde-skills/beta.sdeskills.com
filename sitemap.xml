@@ -7,7 +7,7 @@ sitemap: false
 {%- assign docs = site.html_pages | concat: site.posts -%}
 {%- for c in site.collections -%}{%- if c.output and c.label != "posts" -%}{%- assign docs = docs | concat: c.docs -%}{%- endif -%}{%- endfor -%}
 {%- for p in docs -%}
-{%- if p.sitemap == false or p.url contains "/404" or p.url contains "/page" and p.url contains "/index.html" and p.url != "/index.html" -%}{%- continue -%}{%- endif -%}
+{%- if p.sitemap == false or p.url contains "/404" -%}{%- continue -%}{%- endif -%}
 {%- assign u = p.url | replace: "/index.html", "/" | replace: ".html", "" -%}
 {%- if u contains "/index" -%}{%- assign u = u | replace: "/index", "/" -%}{%- endif -%}
   <url><loc>{{ u | absolute_url }}</loc>{% if p.last_modified_at or p.date %}<lastmod>{{ p.last_modified_at | default: p.date | date_to_xmlschema }}</lastmod>{% endif %}</url>
