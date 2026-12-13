@@ -30,6 +30,7 @@ background: '/img/bg-resources.jpg'
 * [Design a Stock Exchange]({{ '/guides/stock-exchange-system-design' | relative_url }})
 * [Design a Distributed Job Scheduler]({{ '/guides/job-scheduler-system-design' | relative_url }})
 * [Design a Hospital Bed Booking Platform]({{ '/guides/hospital-bed-booking-system-design' | relative_url }})
+* [Design a Distributed Message Queue]({{ '/guides/distributed-message-queue-system-design' | relative_url }})
 * [Can You Do LeetCode Offline?]({{ '/leetcode-offline' | relative_url }})
 
 
