@@ -35,21 +35,24 @@ can solve a new problem in it without hints.
 | 7 | Graphs (BFS/DFS on grids, topological sort, union find) |
 | 8 | Dynamic programming, then mixed review |
 
+**Starting week 1?** Tell us which week you're on in our [free Discord](https://www.sdeskills.com/discord), and find
+someone working through the same roadmap.
+
 ## The sheet
 
 | Pattern | Problems (LeetCode #) |
 |---|---|
-| Arrays and hashing | Two Sum (1), Contains Duplicate (217), Group Anagrams (49), Top K Frequent Elements (347), Product of Array Except Self (238) |
-| Two pointers | Valid Palindrome (125), 3Sum (15), Container With Most Water (11) |
-| Sliding window | Best Time to Buy and Sell Stock (121), Longest Substring Without Repeating Characters (3), Minimum Window Substring (76), Sliding Window Maximum (239) |
-| Stack and monotonic stack | Valid Parentheses (20), Daily Temperatures (739), Largest Rectangle in Histogram (84) |
-| Binary search | Binary Search (704), Search in Rotated Sorted Array (33), Koko Eating Bananas (875) |
-| Linked lists | Reverse Linked List (206), Merge Two Sorted Lists (21), Linked List Cycle (141) |
-| Trees | Maximum Depth of Binary Tree (104), Binary Tree Level Order Traversal (102), Validate Binary Search Tree (98), Lowest Common Ancestor of a BST (235) |
-| Heaps and selection | Kth Largest Element in an Array (215), Merge k Sorted Lists (23), Find Median from Data Stream (295) |
-| Backtracking | Subsets (78), Combination Sum (39), Permutations (46) |
-| Graphs | Number of Islands (200), Clone Graph (133), Course Schedule (207), Redundant Connection (684) |
-| Dynamic programming | Climbing Stairs (70), House Robber (198), Coin Change (322), Longest Increasing Subsequence (300) |
+| Arrays and hashing | <a href="https://leetcode.com/problems/two-sum/" target="_blank" rel="noopener">Two Sum</a> (1), <a href="https://leetcode.com/problems/contains-duplicate/" target="_blank" rel="noopener">Contains Duplicate</a> (217), <a href="https://leetcode.com/problems/group-anagrams/" target="_blank" rel="noopener">Group Anagrams</a> (49), <a href="https://leetcode.com/problems/top-k-frequent-elements/" target="_blank" rel="noopener">Top K Frequent Elements</a> (347), <a href="https://leetcode.com/problems/product-of-array-except-self/" target="_blank" rel="noopener">Product of Array Except Self</a> (238) |
+| Two pointers | <a href="https://leetcode.com/problems/valid-palindrome/" target="_blank" rel="noopener">Valid Palindrome</a> (125), <a href="https://leetcode.com/problems/3sum/" target="_blank" rel="noopener">3Sum</a> (15), <a href="https://leetcode.com/problems/container-with-most-water/" target="_blank" rel="noopener">Container With Most Water</a> (11) |
+| Sliding window | <a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/" target="_blank" rel="noopener">Best Time to Buy and Sell Stock</a> (121), <a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/" target="_blank" rel="noopener">Longest Substring Without Repeating Characters</a> (3), <a href="https://leetcode.com/problems/minimum-window-substring/" target="_blank" rel="noopener">Minimum Window Substring</a> (76), <a href="https://leetcode.com/problems/sliding-window-maximum/" target="_blank" rel="noopener">Sliding Window Maximum</a> (239) |
+| Stack and monotonic stack | <a href="https://leetcode.com/problems/valid-parentheses/" target="_blank" rel="noopener">Valid Parentheses</a> (20), <a href="https://leetcode.com/problems/daily-temperatures/" target="_blank" rel="noopener">Daily Temperatures</a> (739), <a href="https://leetcode.com/problems/largest-rectangle-in-histogram/" target="_blank" rel="noopener">Largest Rectangle in Histogram</a> (84) |
+| Binary search | <a href="https://leetcode.com/problems/binary-search/" target="_blank" rel="noopener">Binary Search</a> (704), <a href="https://leetcode.com/problems/search-in-rotated-sorted-array/" target="_blank" rel="noopener">Search in Rotated Sorted Array</a> (33), <a href="https://leetcode.com/problems/koko-eating-bananas/" target="_blank" rel="noopener">Koko Eating Bananas</a> (875) |
+| Linked lists | <a href="https://leetcode.com/problems/reverse-linked-list/" target="_blank" rel="noopener">Reverse Linked List</a> (206), <a href="https://leetcode.com/problems/merge-two-sorted-lists/" target="_blank" rel="noopener">Merge Two Sorted Lists</a> (21), <a href="https://leetcode.com/problems/linked-list-cycle/" target="_blank" rel="noopener">Linked List Cycle</a> (141) |
+| Trees | <a href="https://leetcode.com/problems/maximum-depth-of-binary-tree/" target="_blank" rel="noopener">Maximum Depth of Binary Tree</a> (104), <a href="https://leetcode.com/problems/binary-tree-level-order-traversal/" target="_blank" rel="noopener">Binary Tree Level Order Traversal</a> (102), <a href="https://leetcode.com/problems/validate-binary-search-tree/" target="_blank" rel="noopener">Validate Binary Search Tree</a> (98), <a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/" target="_blank" rel="noopener">Lowest Common Ancestor of a BST</a> (235) |
+| Heaps and selection | <a href="https://leetcode.com/problems/kth-largest-element-in-an-array/" target="_blank" rel="noopener">Kth Largest Element in an Array</a> (215), <a href="https://leetcode.com/problems/merge-k-sorted-lists/" target="_blank" rel="noopener">Merge k Sorted Lists</a> (23), <a href="https://leetcode.com/problems/find-median-from-data-stream/" target="_blank" rel="noopener">Find Median from Data Stream</a> (295) |
+| Backtracking | <a href="https://leetcode.com/problems/subsets/" target="_blank" rel="noopener">Subsets</a> (78), <a href="https://leetcode.com/problems/combination-sum/" target="_blank" rel="noopener">Combination Sum</a> (39), <a href="https://leetcode.com/problems/permutations/" target="_blank" rel="noopener">Permutations</a> (46) |
+| Graphs | <a href="https://leetcode.com/problems/number-of-islands/" target="_blank" rel="noopener">Number of Islands</a> (200), <a href="https://leetcode.com/problems/clone-graph/" target="_blank" rel="noopener">Clone Graph</a> (133), <a href="https://leetcode.com/problems/course-schedule/" target="_blank" rel="noopener">Course Schedule</a> (207), <a href="https://leetcode.com/problems/redundant-connection/" target="_blank" rel="noopener">Redundant Connection</a> (684) |
+| Dynamic programming | <a href="https://leetcode.com/problems/climbing-stairs/" target="_blank" rel="noopener">Climbing Stairs</a> (70), <a href="https://leetcode.com/problems/house-robber/" target="_blank" rel="noopener">House Robber</a> (198), <a href="https://leetcode.com/problems/coin-change/" target="_blank" rel="noopener">Coin Change</a> (322), <a href="https://leetcode.com/problems/longest-increasing-subsequence/" target="_blank" rel="noopener">Longest Increasing Subsequence</a> (300) |
 
 
 <div class="alert alert-light border mb-4" role="note">
