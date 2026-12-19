@@ -38,6 +38,13 @@ scored on (requirements, problem solving, coding and verification).
   <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/RtGYY3iQMWI?start=2975" title="SDE Skills Mock Algorithm Interview: interviewer feedback" loading="lazy" allowfullscreen></iframe>
 </div>
 
+## Interview prep tips from the community
+
+In our [Interview Preparation Tips Session](https://www.youtube.com/watch?v=uuN4Xh2eNrI), members share what
+worked for them before mock and real interviews: setting a bounded prep goal instead of "solve everything",
+tagging each problem with its pattern, what to do when you get stuck, and quick tricks for estimation
+questions.
+
 ## How to practice coding interviews for free
 
 1. **Pair up with a peer.** Take turns as interviewer and candidate. Being the interviewer teaches you what
