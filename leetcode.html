@@ -64,7 +64,7 @@ background: '/img/bg-leetcode.jpg'
         </ul>
     </div>
     <div class="col-md-3">
-        <iframe width="280" height="158" src="{{ session.video }}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe loading="lazy" title="{{ session.name | escape }}" width="280" height="158" src="{{ session.video }}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 </div>
 {%endfor%}
