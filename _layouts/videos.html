@@ -59,7 +59,7 @@ background: '/img/bg-youtube.jpg'
         {% for video in page.videos%}
         <div class="col-md-6">
             <strong>{{ video.title }}</strong>
-            <iframe width="100%" min-width="320" min-height="200" src="{{ video.link }}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <iframe loading="lazy" width="100%" min-width="320" min-height="200" src="{{ video.link }}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>
         {%endfor%}
     </div>
