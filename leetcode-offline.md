@@ -1,7 +1,8 @@
 ---
 layout: page
 title: "LeetCode Offline or Without Login: Can You Practice?"
-description: LeetCode offline and without login, explained. Running and submitting code needs internet and a free account, but you can still practice coding interview problems offline. Here is how, plus free live practice with other engineers.
+seo_title: "LeetCode Login: Do You Need an Account? Plus Offline Practice"
+description: "Do you need a LeetCode login? You can read problems without one, but running and submitting code needs a free account and internet. How to practice without login or offline, plus free live practice."
 background: '/img/bg-index.jpg'
 permalink: /leetcode-offline
 ---

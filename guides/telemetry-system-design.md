@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Design a Metrics Monitoring (Telemetry) System: System Design Interview Guide"
+seo_title: "Telemetry System Design: Metrics Monitoring Interview Guide"
 description: A step-by-step telemetry and metrics monitoring system design for interviews, covering requirements, ingestion with queues, time-series storage, rollups, sliding-window alerts and scaling, with tested Python code and two free SDE Skills session recordings.
 background: '/img/bg-presenters.jpg'
 permalink: /guides/telemetry-system-design
