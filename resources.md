@@ -19,6 +19,7 @@ background: '/img/bg-resources.jpg'
 * [QuickSelect: Kth Largest Element (LeetCode 215)]({{ '/guides/quickselect-kth-largest-element' | relative_url }})
 * [The Sliding Window Technique]({{ '/guides/sliding-window-technique' | relative_url }})
 * [Monotonic Stack: One Idea, Five LeetCode Problems]({{ '/guides/monotonic-stack' | relative_url }})
+* [Binary Search Patterns: First Index, Last Index and Search on the Answer]({{ '/guides/binary-search-patterns' | relative_url }})
 * [Backtracking Template: Subsets, Combination Sum and Permutations]({{ '/guides/backtracking-template' | relative_url }})
 * [Dynamic Programming Interview Patterns]({{ '/guides/dynamic-programming-patterns' | relative_url }})
 * [Graphs for Coding Interviews: BFS vs Dijkstra, Topological Sort]({{ '/guides/graph-algorithms-interview' | relative_url }})

@@ -71,7 +71,7 @@ someone working through the same roadmap.
 - **Two pointers**: sorted input, or pairs/triples that must satisfy a condition.
 - **Sliding window**: a contiguous subarray or substring with a constraint (longest, shortest, at most k).
 - **Monotonic stack**: "next greater/smaller element" or spans and areas in histograms.
-- **Binary search**: sorted data, or a yes/no answer that flips at some value (search on the answer).
+- **Binary search**: sorted data, or a yes/no answer that flips at some value (search on the answer) ([binary search guide]({{ '/guides/binary-search-patterns' | relative_url }})).
 - **Heap**: repeatedly need the smallest/largest item, top k, or merging sorted streams.
 - **Backtracking**: generate all subsets, permutations or combinations; prune early ([backtracking guide]({{ '/guides/backtracking-template' | relative_url }})).
 - **Graph BFS/DFS**: connected regions, shortest steps in unweighted graphs, dependencies (topological sort) ([graphs guide]({{ '/guides/graph-algorithms-interview' | relative_url }})).
@@ -91,7 +91,7 @@ someone working through the same roadmap.
   <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/m4hvxzLoN_I" title="Monotonic Stack - Daily Coding Practice" loading="lazy" allowfullscreen></iframe>
 </div>
 
-**Binary search templates**
+**Binary search templates** ([written guide]({{ '/guides/binary-search-patterns' | relative_url }}))
 
 <div class="embed-responsive embed-responsive-16by9 mb-3">
   <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/Do95Apr9Ldc" title="Binary Search Templates" loading="lazy" allowfullscreen></iframe>
