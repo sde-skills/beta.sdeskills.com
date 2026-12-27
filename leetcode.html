@@ -53,6 +53,13 @@ background: '/img/bg-leetcode.jpg'
         </p>
     </div>
 </div>
+<style>
+.yt-facade{position:relative;display:inline-block;width:280px;max-width:100%;aspect-ratio:16/9;background:#000;line-height:0}
+.yt-facade img{width:100%;height:100%;object-fit:cover}
+.yt-play{position:absolute;left:50%;top:50%;width:56px;height:40px;margin:-20px 0 0 -28px;background:#f00;border-radius:10px;opacity:.9}
+.yt-play:after{content:"";position:absolute;left:22px;top:11px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.yt-facade iframe{width:100%;height:100%;border:0}
+</style>
 {% for session in site.data.leetcode %}
 <div class="row">
     <div class="col-md-9">
@@ -64,7 +71,8 @@ background: '/img/bg-leetcode.jpg'
         </ul>
     </div>
     <div class="col-md-3">
-        <iframe loading="lazy" title="{{ session.name | escape }}" width="280" height="158" src="{{ session.video }}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        {% assign vid = session.video | split: '/' | last %}
+        <a class="yt-facade" href="https://www.youtube.com/watch?v={{ vid }}" data-yt="{{ vid }}" title="Play: {{ session.name | escape }}"><img src="https://i.ytimg.com/vi/{{ vid }}/mqdefault.jpg" width="280" height="158" loading="lazy" decoding="async" alt="{{ session.name | escape }} video"><span class="yt-play" aria-hidden="true"></span></a>
     </div>
 </div>
 {%endfor%}

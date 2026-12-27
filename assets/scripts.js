@@ -63,3 +63,19 @@ $(document).ready(function() {
 
 
  });
+
+// Click-to-play YouTube thumbnails: load the player only when a visitor asks for it (keeps the page light).
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.yt-facade');
+  if (!a) return;
+  e.preventDefault();
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
+  f.title = a.getAttribute('title') || 'YouTube video';
+  f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+  f.allowFullscreen = true;
+  var box = document.createElement('div');
+  box.className = 'yt-facade';
+  box.appendChild(f);
+  a.parentNode.replaceChild(box, a);
+});
