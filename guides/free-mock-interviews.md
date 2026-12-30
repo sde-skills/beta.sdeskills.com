@@ -32,11 +32,8 @@ practice that, and you can do them for free.
 ## See the feedback from a real mock
 
 From an SDE Skills mock algorithm interview: the interviewer walks through the four areas candidates are
-scored on (requirements, problem solving, coding and verification).
-
-<div class="embed-responsive embed-responsive-16by9 mb-3">
-  <iframe class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/RtGYY3iQMWI?start=2975" title="SDE Skills Mock Algorithm Interview: interviewer feedback" loading="lazy" allowfullscreen></iframe>
-</div>
+scored on (requirements, problem solving, coding and verification). It is the video at the top of this page,
+which starts right at the feedback.
 
 ## Interview prep tips from the community
 
@@ -58,9 +55,12 @@ questions.
 
 SDE Skills is a volunteer-run 501(c)(3) nonprofit for software engineers. Everything is free:
 
-- **Weekly system design and mock interview session**: Saturdays, 9:00 AM Pacific, on Zoom
-- **Weekly data structures and algorithms session**: Sundays, 8:30 AM Pacific, on Zoom
-- **Daily LeetCode practice**: weekdays, 8:00 AM Pacific, on Zoom
+- **Weekly system design and mock interview session**: Saturdays, 9:00 AM Pacific (10:30 PM India time), on Zoom
+- **Weekly data structures and algorithms session**: Sundays, 8:30 AM Pacific (10:00 PM India time), on Zoom
+- **Daily coding interview practice (LeetCode problems)**: weekdays, 8:00 AM Pacific (9:30 PM India time), on Zoom
+
+India times are for November to March; from March to November, while the US is on daylight time, each
+session is one hour earlier in India (for example 9:30 PM instead of 10:30 PM). Pakistan is 30 minutes behind India.
 - **Discord community** to find practice partners and ask questions any time
 
 See the [full schedule]({{ '/programs' | relative_url }}).
@@ -69,6 +69,31 @@ See the [full schedule]({{ '/programs' | relative_url }}).
   <a class="btn btn-primary mt-2" href="https://www.sdeskills.com/zoom">Join a session on Zoom</a>
   <a class="btn btn-outline-primary mt-2" href="https://www.sdeskills.com/discord">Find a practice partner on Discord</a>
 </p>
+
+## A free weekly coding interview practice plan
+
+If you can spare about five hours a week, this routine covers both problem solving and interview skills:
+
+| Day | Practice | Time |
+|---|---|---|
+| Weekdays | Solve one problem in the daily session, out loud | 1 hour |
+| Two evenings | Review the problems you got stuck on and tag each with its pattern | 30 minutes each |
+| Saturday | Mock interview or system design session (as candidate, interviewer or observer) | 1.5 hours |
+| Sunday | Data structures and algorithms session on one pattern | 1.5 hours |
+
+Rotate the patterns you practice (sliding window, binary search, graphs, dynamic programming) so you do not
+only repeat what you already know. Our [DSA practice sheet]({{ '/guides/dsa-practice-sheet' | relative_url }})
+lists problems by pattern.
+
+## FAQ
+
+**Is coding interview practice with SDE Skills really free?** Yes. SDE Skills is a 501(c)(3) nonprofit run by
+volunteer engineers. There is no fee, trial or paid tier.
+
+**Do I need to be in the US?** No. Sessions are online on Zoom, so you can join from any country. Times above
+include India time.
+
+**I am a beginner. Can I still join?** Yes. You can watch first, then try problems or mocks when you are ready.
 
 ## Common mistakes to avoid
 
